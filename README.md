@@ -68,5 +68,5 @@ Nesta etapa foi construída a estrutura HTML da aplicação TaskFlow, com foco n
 
 ### Tecnologias utilizadas
 
-HTML5, Git e GitHub. Nesta etapa não foram utilizados frameworks, bases de dados ou Back-end.
+HTML5, Git e GitHub. 
 
