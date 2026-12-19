@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="TaskFlow, gestão de tarefas."
+    >
+    <title>TaskFlow - Gestão de Tarefas</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <header id="inicio">
+        <h1>TaskFlow</h1>
+        <p>Gestão de tarefas</p>
+
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#nova-tarefa">Nova tarefa</a></li>
+                <li><a href="#tabela-tarefas">Tabela de tarefas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="nova-tarefa" aria-labelledby="titulo-nova-tarefa">
+            <h2 id="titulo-nova-tarefa">Nova tarefa</h2>
+
+            <form action="#" method="post">
+                <p>
+                    <label for="titulo-tarefa">Título da tarefa:</label>
+                    <input
+                        type="text"
+                        id="titulo-tarefa"
+                        name="titulo"
+                        minlength="3"
+                        maxlength="100"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="descricao-tarefa">Descrição:</label>
+                    <textarea
+                        id="descricao-tarefa"
+                        name="descricao"
+                        rows="4"
+                        cols="40"
+                        minlength="5"
+                        maxlength="500"
+                        required
+                    ></textarea>
+                </p>
+
+                <p>
+                    <label for="data-limite">Data limite:</label>
+                    <input
+                        type="date"
+                        id="data-limite"
+                        name="data-limite"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="prioridade-tarefa">Prioridade:</label>
+                    <select id="prioridade-tarefa" name="prioridade" required>
+                        <option value="">Selecione uma prioridade</option>
+                        <option value="baixa">Baixa</option>
+                        <option value="media">Média</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                </p>
+
+                <button type="submit">Adicionar tarefa</button>
+            </form>
+        </section>
+
+        <section id="tabela-tarefas" aria-labelledby="titulo-tabela-tarefas">
+            <h2 id="titulo-tabela-tarefas">Tabela de tarefas</h2>
+
+            <table>
+                <caption>Tarefas registadas no TaskFlow</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Título</th>
+                        <th scope="col">Descrição</th>
+                        <th scope="col">Data limite</th>
+                        <th scope="col">Prioridade</th>
+                        <th scope="col">Estado</th>
+                        <th scope="col">Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Pagar contas</td>
+                        <td>Rever as contas a pagar.</td>
+                        <td><time datetime="2026-12-30">30/12/2026</time></td>
+                        <td>Alta</td>
+                        <td>
+                            <label for="estado-tarefa-1">Situação:</label>
+                            <select id="estado-tarefa-1" name="estado-tarefa-1">
+                                <option value="pendente" selected>Pendente</option>
+                                <option value="concluida">Concluída</option>
+                            </select>
+                        </td>
+                        <td>
+                            <button type="button">Editar</button>
+                            <button type="button">Eliminar</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Fazer compras</td>
+                        <td>Comprar alimentos para a semana.</td>
+                        <td><time datetime="2026-12-30">30/12/2026</time></td>
+                        <td>Média</td>
+                        <td>
+                            <label for="estado-tarefa-2">Situação:</label>
+                            <select id="estado-tarefa-2" name="estado-tarefa-2">
+                                <option value="pendente" selected>Pendente</option>
+                                <option value="concluida">Concluída</option>
+                            </select>
+                        </td>
+                        <td>
+                            <button type="button">Editar</button>
+                            <button type="button">Eliminar</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Organizar o quarto</td>
+                        <td>Arrumar a cama e guardar os livros.</td>
+                        <td><time datetime="2026-12-30">30/12/2026</time></td>
+                        <td>Baixa</td>
+                        <td>
+                            <label for="estado-tarefa-3">Situação:</label>
+                            <select id="estado-tarefa-3" name="estado-tarefa-3">
+                                <option value="pendente">Pendente</option>
+                                <option value="concluida" selected>Concluída</option>
+                            </select>
+                        </td>
+                        <td>
+                            <button type="button">Editar</button>
+                            <button type="button">Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>TaskFlow 2 - Projeto FullStack</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </footer>
+</body>
+</html>
