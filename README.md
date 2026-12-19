@@ -65,16 +65,6 @@ Nesta etapa foi construída a estrutura HTML da aplicação TaskFlow, com foco n
 | Update | Botões "Editar" e campo "Situação" |
 | Delete | Botões "Eliminar" |
 
-### Como visualizar a aplicação
-
-1. Abrir a pasta do projeto.
-2. Abrir o ficheiro `index.html` num navegador Web.
-
-Não é necessário instalar programas nem iniciar um servidor.
-
-### Validação
-
-Validar o ficheiro em https://validator.w3.org/nu/ com a opção **File Upload**.
 
 ### Tecnologias utilizadas
 
